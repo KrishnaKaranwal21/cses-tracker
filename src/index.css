@@ -1,0 +1,10 @@
+/* tailwindcss-disable-next-line */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small helpers */
+.body-gradient {
+  background: linear-gradient(180deg,#f5f9ff 0%, #fbf7ff 100%);
+}
