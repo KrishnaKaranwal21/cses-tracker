@@ -1,16 +1,44 @@
-# React + Vite
+# CSES Algo Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## One-Liner
+A gamified, visually immersive dashboard to track your progress through 400+ Data Structures & Algorithms problems.
 
-Currently, two official plugins are available:
+## Overview
+CSES Algo Tracker is a React-based application designed to help developers master competitive programming. Unlike standard spreadsheets, it introduces a gamified progression experience with XP, streaks, and achievement tiers. The interface uses modern glassmorphism, smooth animations, and dual theme modes to create a clean, polished user experience. All data is stored locally in the browser, so no backend or account setup is required.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Key Features
 
-## React Compiler
+### Gamified Learning
+- Earn XP for every solved problem  
+- Progress through Levels (0–100+)  
+- Daily streak tracking and skill-growth indicators  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Tiered Roadmap
+- Problems categorized into 5 difficulty tiers  
+- Ranges from foundational concepts in "The Essentials" to advanced "Grandmaster" problems  
 
-## Expanding the ESLint configuration
+### Productivity Tools
+- Command Palette for instant navigation (Ctrl + K)  
+- Notes section for each problem  
+- Optional floating AI Assistant UI for hints and summaries  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Visual Experience
+- Glassmorphism-based UI with dark and light modes  
+- Neon hover states, soft shadows, and animated transitions  
+- 3D floating background orbs for depth  
+- Confetti animations on problem completion  
+
+### Local and Secure
+- Data automatically saved to LocalStorage  
+- JSON import/export for progress backup  
+- No external servers, accounts, or databases required  
+
+## Tech Stack
+- React.js  
+- Tailwind CSS  
+- Vite  
+- LocalStorage for persistence  
+
+## Installation
+
+1. Clone the repository  
